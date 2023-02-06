@@ -18,7 +18,7 @@ _S: Je daagt verantwoording voor eigen resultaten, verwerkt ontvangen feedback e
 
 _Deze opdracht is ✔ als:_
 
- _…Je hebt je visitekaartje gemaakt met Node_<br>
+ _✔Je hebt je visitekaartje gemaakt met Node_<br>
  _…Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl_<br>
  _…Je kaartje is gepubliceerd via cyclic.sh_<br>
  _…Het eindresultaat gedocumenteerd in de Readme aan de hand van de DLC_
