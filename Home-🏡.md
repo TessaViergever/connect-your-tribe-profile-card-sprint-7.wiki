@@ -31,23 +31,22 @@ _Deze opdracht is ✔ als:_
 
 ### Ontwerpen ✏️
 
--
+- 06-02-23: nvt. 1e opdracht
 -
 
 ### Bouwen 🔨
 
-
-- 
+- 06-02-23: HTML van sprint 1 visite kaartje gekopieerd, opgesplitst in EJS mappen. (maakt aanpassingen maken makkelijker: op 1 plek aanpassen, toegepast op verschillende pagina's (soort custom properties idee)
 -
 
 ### Integreren ♾
 
--
+- 06-02-23: nvt.
 -
 
 ### Testen 🩺
 
--
+- 06-02-23: server geopend: visitekaartje doet het
 -
 
 
