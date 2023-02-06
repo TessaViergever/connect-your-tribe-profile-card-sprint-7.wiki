@@ -26,7 +26,7 @@ _Deze opdracht is ✔ als:_
 *** 
 ### Analyseren 🔍
 
--
+- 06-02-23: leertaak geforked + gecloned, node.js geinstalleerd, terminal geopend + node installed
 -
 
 ### Ontwerpen ✏️
@@ -35,6 +35,7 @@ _Deze opdracht is ✔ als:_
 -
 
 ### Bouwen 🔨
+
 
 - 
 -
