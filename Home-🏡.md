@@ -26,18 +26,22 @@ _Deze opdracht is ✔ als:_
 *** 
 ### Analyseren 🔍
 
-- 06-02-23: leertaak geforked + gecloned, node.js geinstalleerd, terminal geopend + node installed
--
+- opdracht 1 (06-02-23): leertaak geforked + gecloned, node.js geinstalleerd, terminal geopend + node installed
+- opdracht 2 (08-02-23): later planning maken want ik weet nu niet wat ik moet doen en snap niet hoe projects werkt
 
 ### Ontwerpen ✏️
 
-- 06-02-23: nvt. 1e opdracht
--
+- opdracht 1 (06-02-23): nvt. 
+- opdracht 2 (08-02-23):
+
+1. Maak een schets voor jouw visitekaartje nieuwe stijl, denk aan alle lessen uit Semester 1: The Static Web.
+2. Maak een breakdown met goede HTML tags en wat hints over CSS en eventueel JS voor interactie.
+3. Geef met een afwijkende kleur aan welke gegevens uit whois.fdnd.nl komen.
 
 ### Bouwen 🔨
 
 - 06-02-23: HTML van sprint 1 visite kaartje gekopieerd, opgesplitst in EJS mappen. (maakt aanpassingen maken makkelijker: op 1 plek aanpassen, toegepast op verschillende pagina's (soort custom properties idee)
--
+- 
 
 ### Integreren ♾
 
