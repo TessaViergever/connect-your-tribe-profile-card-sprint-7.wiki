@@ -19,7 +19,7 @@ _S: Je daagt verantwoording voor eigen resultaten, verwerkt ontvangen feedback e
 _Deze opdracht is ✔ als:_
 
  _✔Je hebt je visitekaartje gemaakt met Node_<br>
- _…Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl_<br>
+ _✔Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl_<br>
  _…Je kaartje is gepubliceerd via cyclic.sh_<br>
  _…Het eindresultaat gedocumenteerd in de Readme aan de hand van de DLC_
 
@@ -32,25 +32,21 @@ _Deze opdracht is ✔ als:_
 ### Ontwerpen ✏️
 
 - opdracht 1 (06-02-23): nvt. 
-- opdracht 2 (08-02-23):
-
-1. Maak een schets voor jouw visitekaartje nieuwe stijl, denk aan alle lessen uit Semester 1: The Static Web.
-2. Maak een breakdown met goede HTML tags en wat hints over CSS en eventueel JS voor interactie.
-3. Geef met een afwijkende kleur aan welke gegevens uit whois.fdnd.nl komen.
+- opdracht 2 (08-02-23): nieuwe schets gemaakt met html tags + css hints (en wat ideëen voor JS. Met roze aangegeven welke gegevens uit whois komen.
 
 ### Bouwen 🔨
 
-- 06-02-23: HTML van sprint 1 visite kaartje gekopieerd, opgesplitst in EJS mappen. (maakt aanpassingen maken makkelijker: op 1 plek aanpassen, toegepast op verschillende pagina's (soort custom properties idee)
-- 
+- opdracht 1 (06-02-23): HTML van sprint 1 visite kaartje gekopieerd, opgesplitst in EJS mappen. (maakt aanpassingen maken makkelijker: op 1 plek aanpassen, toegepast op verschillende pagina's (soort custom properties idee)
+- opdracht 2 (08-02-23): 
 
 ### Integreren ♾
 
 - 06-02-23: nvt.
--
+- opdracht 2 (09-02-23): gitcommitgedaaan.
 
 ### Testen 🩺
 
-- 06-02-23: server geopend: visitekaartje doet het
--
+- opdracht 1 (06-02-23): server geopend: visitekaartje doet het
+- opdracht 2 (08-02-23): server geopend: visitekaartje doet het
 
 
