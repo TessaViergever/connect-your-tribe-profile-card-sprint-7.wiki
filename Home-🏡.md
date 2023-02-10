@@ -20,8 +20,8 @@ _Deze opdracht is ✔ als:_
 
  _✔Je hebt je visitekaartje gemaakt met Node_<br>
  _✔Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl_<br>
- _…Je kaartje is gepubliceerd via cyclic.sh_<br>
- _…Het eindresultaat gedocumenteerd in de Readme aan de hand van de DLC_
+ _✔Je kaartje is gepubliceerd via cyclic.sh_<br>
+ _…Het eindresultaat gedocumenteerd in de wiki aan de hand van de DLC_
 
 *** 
 ### Analyseren 🔍
@@ -42,7 +42,8 @@ _Deze opdracht is ✔ als:_
 ### Integreren ♾
 
 - 06-02-23: nvt.
-- opdracht 2 (09-02-23): gitcommitgedaaan.
+- opdracht 2 (09-02-23): gitcommitgedaan 
+- 10-02-23: live link gemaakt met Cyclic
 
 ### Testen 🩺
 
